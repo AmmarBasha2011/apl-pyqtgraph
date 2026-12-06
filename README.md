@@ -24,7 +24,7 @@ pip install pyqtgraph
 
 ## الكلمات اللي بتضيفها
 
-**2712 عنصراً عربياً** (الدوال: 2503، الثوابت: 209).
+**2704 عنصراً عربياً** (الدوال: 2503، الثوابت: 201).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -2724,14 +2724,6 @@ pip install pyqtgraph
 | `باي_كيو_تي_غراف_ونيتس_ZT` | `pyqtgraph.units.ZT` | ثابت |
 | `باي_كيو_تي_غراف_ونيتس_ZV` | `pyqtgraph.units.ZV` | ثابت |
 | `باي_كيو_تي_غراف_ونيتس_ZW` | `pyqtgraph.units.ZW` | ثابت |
-| `باي_كيو_تي_غراف_ونيتس_Ω` | `pyqtgraph.units.Ω` | ثابت |
-| `باي_كيو_تي_غراف_ونيتس_ب` | `pyqtgraph.units.PΩ` | ثابت |
-| `باي_كيو_تي_غراف_ونيتس_ت` | `pyqtgraph.units.TΩ` | ثابت |
-| `باي_كيو_تي_غراف_ونيتس_ج` | `pyqtgraph.units.GΩ` | ثابت |
-| `باي_كيو_تي_غراف_ونيتس_ز` | `pyqtgraph.units.ZΩ` | ثابت |
-| `باي_كيو_تي_غراف_ونيتس_م` | `pyqtgraph.units.MΩ` | ثابت |
-| `باي_كيو_تي_غراف_ونيتس_ي` | `pyqtgraph.units.EΩ` | ثابت |
-| `باي_كيو_تي_غراف_ونيتس_ي_2` | `pyqtgraph.units.YΩ` | ثابت |
 | `باي_كيو_تي_غراف_ويدجيتس_راو_يماج_ويدجيت_QT_LIB` | `pyqtgraph.widgets.RawImageWidget.QT_LIB` | ثابت |
 | `باي_كيو_تي_غراف_ويدجيتس_ريموت_جرافيكس_عرض_QT_LIB` | `pyqtgraph.widgets.RemoteGraphicsView.QT_LIB` | ثابت |
 | `باي_كيو_تي_غراف_يكسامبليس_GL_بينتير_عنصر_SIZE` | `pyqtgraph.examples.GLPainterItem.SIZE` | ثابت |
