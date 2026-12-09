@@ -1,18 +1,19 @@
 {
-  "name": "pyqtgraph",
-  "version": "1.0.0",
-  "title": "مكتبة pyqtgraph للغة APL",
-  "description": "رسوم علمية سريعة بواجهة Qt. كلمات عربية للغة APL تلف حزمة pyqtgraph.",
-  "entry": "pyqtgraph_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyqtgraph"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyqtgraph"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyqtgraph"
+ "name": "pyqtgraph",
+ "version": "1.0.0",
+ "title": "مكتبة pyqtgraph للغة APL",
+ "description": "رسوم علمية سريعة بواجهة Qt. كلمات عربية للغة APL تلف حزمة pyqtgraph.",
+ "entry": "pyqtgraph_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyqtgraph"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyqtgraph"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyqtgraph",
+ "package": "pyqtgraph"
 }
